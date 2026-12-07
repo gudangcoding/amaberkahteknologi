@@ -2,6 +2,7 @@
 
 Website statis SEO-friendly untuk **AMA Berkah Teknologi** (`https://amaberkahteknologi.com`), penyedia layanan:
 - Jasa instalasi CCTV
+- Instalasi listrik rumah, kantor, dan bangunan
 - IT support & maintenance
 - Instalasi jaringan komputer & WiFi
 - Konsultan IT
